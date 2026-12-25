@@ -77,7 +77,6 @@ The Power BI dashboard includes four slicers (Year, Region, Category, and Segmen
 ## Project Files
 
 - `Retail_Sales_Analysis.ipynb`: Python notebook with data preparation, analysis, and visualizations
-- `Superstore_Dashboard.pbix`: Interactive Power BI dashboard
 - `dashboard_preview.png`: Dashboard screenshot
 
 ## Skills Demonstrated
