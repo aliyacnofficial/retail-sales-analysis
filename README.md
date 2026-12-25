@@ -55,7 +55,7 @@ This project analyzes 10,194 retail transactions from the Sample Superstore data
 
 The Power BI dashboard includes four slicers (Year, Region, Category, and Segment), KPI cards for Total Sales, Total Profit, Profit Margin, and Quantity, and charts for monthly sales trend, profit by sub-category, discount versus profit, and sales by category.
 
-![Power BI Dashboard](dashboard_preview.png)
+![Power BI Dashboard](python%20dashboad.png.png)
 
 ## Business Recommendations
 
